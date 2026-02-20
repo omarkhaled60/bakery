@@ -1,0 +1,373 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+}
+body{
+  font-family: "Alegreya Sans", sans-serif;
+}
+/* start header */
+header{
+  background-image: url(./image/drew-coffman-1872\ \(1\).jpg);
+  height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+}
+
+i{
+  color: white;
+   width: 30px;
+   height: 30px;
+   border-radius: 50%;
+   background-color: #8e7754;
+   padding: 4px 0 0 6px;
+}
+
+header::after{
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0,0,0,0.3);
+  z-index: 1;
+}
+
+nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 110px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 3;
+  background-color:brown;
+}
+nav img{
+  width: 150px;
+}
+
+nav ul{
+  display: flex;
+  color: white;
+  font-size: 17px;
+}
+
+nav ul li{
+  padding: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav ul li:hover{
+  color: #ae9768;
+}
+nav ul .Home:hover{
+  color: white;
+}
+nav ul .Home{
+  position: relative;
+}
+nav ul .Home::before{
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: 2px;
+  width: 100%;
+  height: 3px;
+  background-color: #ae9768;
+  
+}
+.content{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: rgba(255,255,255,.92);
+  z-index: 2;
+}
+.content h3{
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+.content h2{
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+.content p{
+  font-size: 20px;
+  width: 580px;
+}
+.button button{
+    border: none;
+    padding: 20px;
+    margin-top: 20px;
+    color: white;
+    transition: 0.2s all linear;
+    
+}
+.button .btn1:hover,.button .btn2:hover{
+    background-color: white;
+    color: black;
+}
+.button .btn1{
+    background-color: #8e7754;
+    margin-right: 5px;
+}
+.button .btn2{
+    background-color: transparent;
+    border: 2px solid white;
+}
+/* end header */
+/* start About */
+.About{
+    margin: 90px ;
+    display: flex;
+}
+.About img{
+    width: 30%;
+    margin-right:60px;
+}
+.text{
+    margin-top: 60px;
+}
+.text h3{
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #686868;
+}
+.text p{
+    margin-bottom: 20px;
+    font-size: 15px;
+    width: 57%;
+    color: #686868;
+}
+.text .brands,.users,.heart,.check{
+    display: flex;
+    gap: 20px;
+}
+.location{
+  display: flex;
+  background-color: #f8f8f8;
+  padding: 80px;
+}
+.location .info{
+  margin-left: 30px;
+   width: 39%;
+
+}
+.location .info h2{
+  margin: 70px 0 30px 0;
+  font-size: 20px;
+  color: #686868;
+
+}
+.location .info p{
+  margin-bottom: 15px;
+  color: #686868;
+  font-size: 15px;
+}
+.location img{
+  width: 40%;
+  margin-left: 30px;
+}
+/* end About */
+/* start Baking */
+.Baking h3{
+  text-align: center;
+  margin: 50px 0 20px 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+.Baking .words p{
+  text-align: center;
+  color: #686868;
+}
+.bread{
+  display: flex;
+  gap: 10px;
+  margin-top: 50px;
+
+}
+.Superiors img,.Bagels img,.Cookies img{
+  width: 80%;
+  margin-left: 60px;
+
+}
+.Superiors h3,.Bagels h3,.Cookies h3{
+  font-weight: 400;
+ 
+}
+.Superiors p,.Bagels p,.Cookies p{
+  width: 70%;
+  margin-left: 70px;
+  text-align: center;
+   color: #686868;
+}
+/* end Baking */
+/* start contact */
+.contact{
+  display: flex;
+  background-color:#f8f8f8;
+  margin-top: 80px;
+  padding: 100px;
+}
+.contatc-info h3{
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.contatc-info p{
+  width: 75%;
+  color: #686868;
+}
+.links .details{
+  margin: 20px 0 30px 0;
+}
+.map,.phone,.headphones,.envelop{
+  display: flex;
+  gap: 20px;
+}
+
+.contact img{
+  width: 50%;
+}
+/* end contact */
+/* start footer */
+.footer{
+  display: flex;
+  background-color: #403d38;
+  gap: 80px;
+}
+.colum1{
+  margin-left: 70px;
+  width: 20%;
+}
+.colum1 h3{
+  color: white;
+  font-weight: 400;
+  font-size: 15px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.colum1 .p1{
+   color: #969696;
+  width:90%;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+.colum1 .p2{
+  color: #969696;
+  font-size: 16px;
+  width: 90%;
+}
+.colum2 h3{ 
+  color: white;
+  font-weight: 400;
+  font-size: 15px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.colum2 p{
+  color:#969696 ;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  position: relative;
+}
+.colum2 p::before{
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: -10px;
+  border-top: 5px solid transparent;
+  border-left: 5px solid  rgba(255, 255, 255, 0.34);;
+  border-right: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  width: 0;
+  height: 0;
+}
+.colum3 h3{ 
+  color: white;
+  font-weight: 400;
+  font-size: 15px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.colum3 p{
+  color:#969696 ;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  position: relative;
+}
+.colum3 p::before{
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: -10px;
+  border-top: 5px solid transparent;
+  border-left: 5px solid  rgba(255, 255, 255, 0.34);;
+  border-right: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  width: 0;
+  height: 0;
+}
+.colum4 h3{ 
+  color: white;
+  font-weight: 400;
+  font-size: 15px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.colum4 p{
+  color:#969696 ;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  position: relative;
+}
+/* end footer */
+/* start footer-logo */
+.footer-logo{
+  background-color: #353330;
+  text-align: center;
+  padding-bottom:60px ;
+}
+.footer-logo img{
+  margin-bottom: 20px;
+  margin-top: 40px;
+}
+.footer-logo p{
+  color: #686868;
+  margin-bottom: 10px;
+}
+.social-icons {
+  display: flex;
+  gap: 10PX;
+  justify-content: center;
+  color: #686868;
+  cursor: pointer;
+}
+.social-icons i{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #8e7754;
+  color: white;
+  padding: 5px;
+   transition: 0.7s linear all;
+}
+.social-icons i:hover{
+  background-color: #0275d8
+}
+.social-icons .fa-google:hover{
+  background-color: orangered;
+}
+/* end footer-logo */
